@@ -41,14 +41,14 @@ export interface Database {
         Update: Partial<Database['public']['Tables']['websites']['Insert']>;
       };
     };
-    Views: {};
+    Views: Record<string, never>;
     Functions: {
       execute_query: {
         Args: { query: string; params: unknown[] };
         Returns: Record<string, unknown>;
       };
     };
-    Enums: {};
+    Enums: Record<string, never>;
   };
 }
 

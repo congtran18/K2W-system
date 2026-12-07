@@ -453,7 +453,7 @@ export class AdvancedAnalyticsService {
    */
   private parseDateRange(dateRange: string): { start: string; end: string } {
     const endDate = new Date();
-    let startDate = new Date();
+    const startDate = new Date();
     
     if (dateRange.endsWith('d')) {
       const days = parseInt(dateRange.replace('d', ''));

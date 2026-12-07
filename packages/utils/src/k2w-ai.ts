@@ -315,7 +315,7 @@ Return results in structured format for easy parsing.
     let title = '';
     let metaTitle = '';
     let metaDescription = '';
-    let body = content;
+    const body = content;
     let bodyHtml = '';
     const headings: Array<{ level: number; text: string }> = [];
     const internalLinks: Array<{ text: string; url: string }> = [];

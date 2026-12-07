@@ -12,7 +12,8 @@ export const errorHandler = (
   res: Response,
   next: NextFunction
 ): void => {
-  let { statusCode = 500, message } = error;
+  const statusCode = error.statusCode ?? 500;
+  let { message } = error;
 
   // Log error for debugging
   console.error('Error:', {

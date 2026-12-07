@@ -8,6 +8,7 @@ import { Request, Response, NextFunction } from 'express';
 
 // Extend Request interface for user data
 declare global {
+  // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace Express {
     interface Request {
       user?: {
