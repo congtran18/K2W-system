@@ -14,7 +14,7 @@
     "@k2w/database": "workspace:*",
     "@k2w/ui": "workspace:*",
     "@k2w/utils": "workspace:*",
-    "@radix-ui/react-slot": "^1.0.2",
+    "@radix-ui/react-slot": "^1.5.0",
     "@supabase/supabase-js": "^2.38.4",
     "@tanstack/react-query": "^5.90.2",
     "@tanstack/react-query-devtools": "^5.90.2",
